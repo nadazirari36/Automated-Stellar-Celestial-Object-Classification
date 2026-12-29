@@ -1,0 +1,42 @@
+[
+  {
+    "Model": "Logistic Regression",
+    "Accuracy": 0.94555,
+    "Balanced Accuracy": 0.9530040843697308,
+    "Macro F1": 0.9397062249580416,
+    "ROC-AUC (Macro)": 0.9874889526317651,
+    "Log-Loss": 0.17443601188470675
+  },
+  {
+    "Model": "Random Forest",
+    "Accuracy": 0.97335,
+    "Balanced Accuracy": 0.9732025011241466,
+    "Macro F1": 0.9696496682263662,
+    "ROC-AUC (Macro)": 0.9955135353595171,
+    "Log-Loss": 0.10239492050100595
+  },
+  {
+    "Model": "Gradient Boosting (LightGBM)",
+    "Accuracy": 0.9768,
+    "Balanced Accuracy": 0.9746411613366882,
+    "Macro F1": 0.9732816680925627,
+    "ROC-AUC (Macro)": 0.9965671961386615,
+    "Log-Loss": 0.07412466365256248
+  },
+  {
+    "Model": "Deep Neural Network (AstroMLP)",
+    "Accuracy": 0.96745,
+    "Balanced Accuracy": 0.9683358241487653,
+    "Macro F1": 0.9633962477699209,
+    "ROC-AUC (Macro)": 0.9944326121890111,
+    "Log-Loss": 0.10873260349035263
+  },
+  {
+    "Model": "Random Forest (Photometry-Only)",
+    "Accuracy": 0.88545,
+    "Balanced Accuracy": 0.8585223278494575,
+    "Macro F1": 0.8555322095710935,
+    "ROC-AUC (Macro)": 0.9669878530418731,
+    "Log-Loss": 0.3242025258469736
+  }
+]
