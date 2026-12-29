@@ -27,6 +27,9 @@ Thumbs.db
 # Jupyter
 .ipynb_checkpoints/
 
+# Matplotlib caches/configuration
+.mpl_config/
+
 # Local experiment outputs
 wandb/
 mlruns/

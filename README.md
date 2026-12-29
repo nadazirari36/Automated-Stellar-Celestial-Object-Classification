@@ -151,6 +151,28 @@ Astrophysical Interpretation:
 
 ---
 
+## 🔐 Using Your Own Data and Configuration
+
+This project does not require personal API keys or credentials for normal use. When
+adapting it for your own work:
+
+- Replace the example CSV files in `data/raw/` and `data/processed/` with data you
+  are authorized to use. Keep large, private, or sensitive datasets out of Git.
+- Keep trained models containing private or proprietary data out of public
+  repositories unless you have permission to share them.
+- Put machine-specific paths, secrets, and API keys in environment variables or a
+  local ignored configuration file. Never commit credentials, tokens, passwords,
+  private keys, or personal dataset exports.
+- Generated environments, caches, notebook checkpoints, virtual environments,
+  and local experiment outputs are ignored by Git.
+- Review `git status` before committing and confirm that no private or personal
+  files are staged.
+
+The public project should contain reusable code and documentation, not your
+personal identity, credentials, private paths, or confidential data.
+
+---
+
 ## 📈 Generated Scientific Figures
 
 All figures are automatically generated in `reports/figures/`:
